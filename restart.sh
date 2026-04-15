@@ -1,8 +1,10 @@
 #!/bin/bash
-# ── Restart Discord Watchlist Bot ──────────────────────────────────────────────────────
+# ── Restart Discord Watchlist Bot ─────────────────────────────────────────────
+
+BOT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "Stopping bot..."
-./stop.sh
+"$BOT_DIR/stop.sh"
 sleep 2
 echo "Starting bot..."
-./start.sh
+"$BOT_DIR/start.sh"
